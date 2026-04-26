@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Amsterdam Reflection</title>
+
+  <style>
+
+    .main-photo {
+    max-width: 600px;   
+    width: 100%;        
+    display: block;
+    margin: 20px auto;  
+    border-radius: 10px; 
+    }
+
+    .intro-text {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 16px;
+    line-height: 1.6;
+    text-align: center; 
+    }
+
+    .home-header {
+    position: relative;
+
+    background-image: url("amsterdam.JPG"); 
+    background-size: cover;
+    background-position: center;
+
+    height: 60vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+
+    text-align: center;
+    }
+
+    .home-header h1 {
+    font-weight: 700;
+    text-shadow:
+        0 0 8px rgba(0, 0, 0, 0.6),
+        0 4px 12px rgba(0, 0, 0, 0.6);
+    color: white; 
+    }
+
+    .home-header h2 {
+    font-weight: 500;
+    text-shadow:
+        0 0 6px rgba(0, 0, 0, 0.5),
+        0 3px 10px rgba(0, 0, 0, 0.6);
+    }
+    
+    .home-header h1,
+    .home-header h2 {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 8px 16px;
+    border-radius: 8px;
+    }
+
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-content">
+        
+      <h2><a href="index.html">MV</a></h2>
+      <button class="menu-toggle">☰</button>
+      <div class="nav-links">
+        <a href="casarosso.html">Casa Rosso</a>
+        <a href="bonton.html">BonTon</a>
+        <a href="alejandra.html">Talk with Alejandra Ortiz</a>
+        <a href="boomsteeg.html">Redlight Office Boomsteeg</a>
+        <a href="mark.html">Talk with "Mike"</a>
+        <a href="museum.html">Wereld Museum</a>
+        <a href="nfs.html">Talk with Not for Sale/DIGNITA</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="home-header">
+    <h1>Amsterdam Reflection</h1>
+    <h2>By: Mia Vassilovski</h2>
+  </section>
+    
+<p class="intro-text">
+  Our trip to Amsterdam this past week was truly an incredible experience. I am so grateful to have had the opportunity to learn so much from a range of places and individuals. This website is a compilation of my notes and reflections throughout the week.
+</p>
+<img src="classphoto.jpg" alt="amsterdam" class="main-photo">  <script>
+    // toggle menu for mobile
+    const toggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    toggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    }); 
+    
+  </script>
+
+  <script>
+  // select all nav links, including MV in the <h2>
+  const links = document.querySelectorAll('nav a');
+  const current = location.pathname.split('/').pop() || 'index.html';
+
+  links.forEach(link => {
+    const href = link.getAttribute('href').split('/').pop();
+    if (href === current) {
+      link.classList.add('active');
+    }
+  });
+</script>
+
+
+</body>
+</html>

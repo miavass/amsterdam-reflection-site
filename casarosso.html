@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Amsterdam Reflection</title>
+
+  <style>
+     .reflection {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  line-height: 1.7;
+}
+
+.reflection h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.date {
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+.reflection h2 {
+  margin-top: 2rem;
+  font-family: 'Playfair Display', serif;
+  border-left: 4px solid #e8aeb7; /* soft pink accent */
+  padding-left: 10px;
+}
+
+.reflection ul {
+  margin-left: 1.2rem;
+}
+
+.qa {
+  margin-top: 1rem;
+}
+
+.question {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.answer {
+  margin-left: 1rem;
+  color: #444;
+}
+    /* /*
+    .home-header {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px; 
+    background-image: url('../photos/sep_photos/fav7.JPG');
+    background-size: cover;
+    background-position: center;
+    color: white; 
+    font-family: 'Playfair Display', serif;
+    }
+
+    .home-header h1 {
+    font-size: 4rem;
+    margin: 0;
+    }
+
+    .home-header h1 {
+    font-size: 4rem;
+    color: black;
+    text-shadow: 2px 2px 5px white;
+    }
+    */
+.intro-text {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 16px;
+    line-height: 1.6;
+    text-align: center; 
+    }
+
+    .home-header {
+    position: relative;
+
+    background-image: url("redlight.jpg"); 
+    background-size: cover;
+    background-position: center;
+
+    height: 40vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+
+    text-align: center;
+    }
+
+    .home-header h1 {
+    font-weight: 700;
+    text-shadow:
+        0 0 8px rgba(0, 0, 0, 0.6),
+        0 4px 12px rgba(0, 0, 0, 0.6);
+    color: white; 
+    }
+
+    .home-header h2 {
+    font-weight: 500;
+    text-shadow:
+        0 0 6px rgba(0, 0, 0, 0.5),
+        0 3px 10px rgba(0, 0, 0, 0.6);
+    }
+    
+    .home-header h1,
+    .home-header h2 {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 8px 16px;
+    border-radius: 8px;
+    }
+
+    .month-content {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    text-align: left;
+    }
+
+    .week {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+    }
+
+    .week h2 {
+    border-left: 4px solid var(--light-pink);
+    padding-left: 10px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+    }
+
+    .week p {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 1rem;
+    }
+
+    .photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 1rem; /* spacing between photos */
+    margin-top: 1rem;
+    }
+
+    .photos figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #fffdf8; /* optional cream background */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .photos img {
+    width: 100%;
+    height: 200px; /* keeps all images even */
+    object-fit: cover; /* crops without distortion */
+    display: block;
+    }
+
+    .photos figcaption {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+    text-align: center;
+    }
+    
+/*     
+    .home-header {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px; 
+    background-image: url('redlight.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white; 
+    font-family: 'Playfair Display', serif;
+    }
+
+    .home-header h1 {
+    font-size: 4rem;
+    margin: 0;
+    }
+
+    .home-header h1 {
+    font-size: 4rem;
+    color: black;
+    text-shadow: 2px 2px 5px white;
+    }
+    */
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-content">
+      <h2><a href="index.html">MV</a></h2>
+      <button class="menu-toggle">☰</button>
+      <div class="nav-links">
+        <a href="casarosso.html">Casa Rosso</a>
+        <a href="bonton.html">BonTon</a>
+        <a href="alejandra.html">Talk with Alejandra Ortiz</a>
+        <a href="boomsteeg.html">Redlight Office Boomsteeg</a>
+        <a href="mark.html">Talk with "Mike"</a>
+        <a href="museum.html">Wereld Museum</a>
+        <a href="nfs.html">Talk with Not for Sale/DIGNITA</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="home-header">
+    <h1>Casa Rosso</h1>
+    <p></p>
+  </section>
+
+  <section class="month-content">
+    <div class="week">
+        <!-- <h2>Week 5: 9/29/25 - 10/5/25</h2>
+        <p></p>
+        <div class="photos">
+        <figure class="photo-overlay">
+            <img src="" alt="">
+            <figcaption></figcaption>
+        </figure>
+        </div> -->
+    </div>
+
+<section class="reflection">
+
+  <h1>Casa Rosso Reflection</h1>
+  <p class="date">Sunday, April 19</p>
+
+  <h2>My Expectations Before Entering the Show</h2>
+  <ul>
+    <li>
+      I honestly had no expectations because I had absolutely no idea what to expect! I felt a bit of nerves since this was my first time attending something like this, but I was also filled with curiosity. I figured this would likely be my only time going to a sex show, and I was grateful for it to be an academic experience, which also caused me to go in with a very open mind and ready to learn.
+    </li>
+  </ul>
+
+  <h2>My Experience as a Spectator/Guest at the Show</h2>
+  <ul>
+    <li>
+      I sat in the very back for personal comfort, and while I was not personally brought to the stage as a volunteer, it was very interesting to see the volunteers who did get called up, especially when it was people from our class. There was a lot of cheering and clapping, which I joined in on. I was really intrigued because every performance was different. It began with very intense sexual intimacy between a man in a plague mask and a woman with a cat-woman mask, but then the second performance was just a solo dancer!
+    </li>
+  </ul>
+
+  <h2>My Experience Summarized</h2>
+  <ul>
+    <li>
+      Again, the show was unlike anything I have experienced, so the show merely met my expectations that I would leave the experience with a new understanding of sex shows and what they are.
+    </li>
+    <li>
+      I took notes on my thoughts on specific performances, which I will include below… These are my very candid thoughts and first impressions, which have altered slightly after taking time to process and think about what I had seen.
+      <ul>
+        <li>
+          First performance:
+          <ul>
+            <li>I felt disgusted at the man, not the woman</li>
+            <li>I noticed I felt pity for the woman, and anger and repulsion at the man for approaching the woman as he did.</li>
+            <li>Evoked past thoughts regarding our conversation with Gunilla that all women in sex work are victims.</li>
+            <li>I thought it would have more flow, with more smooth artistic and dance elements, but it was very rigid and just a lot of intercourse.</li>
+          </ul>
+        </li>
+
+        <li>
+          Second performance:
+          <ul>
+            <li>The beginning of the performance was what I had expected: artistic but sensual dancing.</li>
+            <li>Then, the dancer did something at the end of the performance that left me very shocked and jarred. It made me really wonder how much physical pain goes into a job like this.</li>
+          </ul>
+        </li>
+
+        <li>
+          Pole dancing/aerial performance:
+          <ul>
+            <li>This one was my favorite. This dancer was so strong, doing calisthenics and handstands, aerial acrobatics, and pole dancing. I was simply in awe of her strength, and what really caught my attention was how the woman genuinely seemed to be having fun. Unlike the previous women, who had smiled, this particular dancer looked like she had pure, genuine joy and excitement as she went through her routine.</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>Final Thoughts</h2>
+  <ul>
+    <li>In the duet performances, women seemed submissive in every one.</li>
+    <li>This experience really had me questioning my biases. For example, I am not sure if this stemmed from stigma or preexisting self-biases, but I had to remind myself that the men are sex workers too cause I just see them as the perpetrators. I thought about Gunilla’s point of view as a radical feminist, and while I did not agree with many of her points, I started to see her perspective of women always being the victim, portrayed as weaker and submissive to the male counterpart.</li>
+    <li>The transitions between performances were so jarring – it would go from very intense sexual intercourse and crude scenes to an artistic dance and gymnastics routine. Honestly, this in particular showed the diversity in the types of sex work that exist, because I had a very cookie-cutter expectation that sex work was purely sex.</li>
+    <li>I am grateful I was able to go, but I will likely not attend another show in my future.</li>
+  </ul>
+
+</section>
+
+    <div class="photos">
+  <figure class="photo-overlay">
+    <img src="casarossooutside.jpg" alt="outside">
+    <figcaption>Outside view of Casa Rosso</figcaption>
+  </figure>
+
+  <figure class="photo-overlay">
+    <img src="ticket.jpg" alt="ticket">
+    <figcaption>The ticket!</figcaption>
+  </figure>
+</div>
+</section>
+    
+
+  <script>
+    // toggle menu for mobile
+    const toggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    toggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+  <script>
+    // auto-highlight nav link with 'active' class
+    const links = document.querySelectorAll('.nav-links a');
+    const current = location.pathname.split('/').pop() || 'index.html';
+
+    links.forEach(link => {
+        const href = link.getAttribute('href').split('/').pop();
+        if (href === current) {
+        link.classList.add('active');
+        }
+        // optional: treat mv.html as index if you use that for home
+        if (current === '' && (href === 'index.html' || href === 'mv.html')) {
+        link.classList.add('active');
+        }
+    });
+    </script>
+
+</body>
+</html>
